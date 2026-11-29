@@ -1,0 +1,20 @@
+Score: 0
+Remaining Energy: 98
+Remaining Time: 49
+[   ] Master Key
+[   ] Clue Digit 4
+[   ] Clue Digit 2
+[   ] Clue Digit 7
+[   ] Cabinet Unlocked
+[   ] Train Key
+[   ] Fuse Collected
+[   ] Fuse Installed
+[   ] Lift Pass
+[   ] Lift 2 Active
+[   ] Passenger Rescued
+[   ] Cat Carrier
+[   ] Cat Secured
+[   ] Train Prepared
+[   ] Mission Won
+[   ] Mission Failed
+ YOU HAVE LOST THE GAME

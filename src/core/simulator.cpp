@@ -104,7 +104,7 @@ if(itemSymbol==ENT_FUSE){
     
 }
 if(itemSymbol==ENT_CABINET_TRAIN_KEY){
-    if(currentFloor!=5 || currentRoom!=2){
+    if(currentFloor!=4 || currentRoom!=2){
         cout<<"The Train key can only be used in F5-R2"<<endl;
         return false;
     }
@@ -180,6 +180,10 @@ bool handleCollectCommand(char itemSymbol, int currentFloor, int currentRoom,
   }
   if ((itemSymbol==ENT_CONTROL_PANEL)||(itemSymbol == ENT_PASSENGER)||(itemSymbol == ENT_CAT)){
     cout << "You cannot put this in your inventory"<< endl;
+    return false;
+  }
+  if ((itemSymbol == ENT_CLUE_4) || (itemSymbol == ENT_CLUE_2) || (itemSymbol == ENT_CLUE_7)){
+    cout << "Clue digits cannot be collected. Use 'inspect' to record the clue!" << endl;
     return false;
   }
   if ((itemSymbol==ENT_CABINET_TRAIN_KEY)&&(objectives[OBJ_CABINET_UNLOCKED]) == false){

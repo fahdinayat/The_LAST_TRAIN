@@ -1,6 +1,6 @@
 Score: 0
 Remaining Energy: 98
-Remaining Time: 49
+Remaining Time: 48
 [   ] Master Key
 [   ] Clue Digit 4
 [   ] Clue Digit 2

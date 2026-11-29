@@ -343,4 +343,8 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
   else if (energy == 0 || time == 0){objectives[15] = true; cout << "Out of Energy or Time"<<endl;}
   else {cout << "You Quit"<<endl;}
   writeGameSummaryReport("./out/game_summary.txt", score, energy, time, objectives, objectives[14]);
+  cout << "\n=== GAME SUMMARY ===" << endl;
+  cout << "Final Score: " << score << " | Energy: " << energy << " | Time: " << time << endl;
+  renderObjectivesChecklist(objectives);
+  cout << "Summary report saved to ./out/game_summary.txt" << endl;
 }

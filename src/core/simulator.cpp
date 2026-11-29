@@ -275,6 +275,7 @@ bool handleUnlockCabinetCommand(const char* code, int currentFloor, int currentR
 
 
 void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int& score,char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,bool objectives[16], int& emergencyTripsLeft,char horizontalConn[5][3],char roomEntities[5][4][5],int entityCounts[5][4]){
+
   bool over=false;
   int tFloor=0,tRoom=0;
   string command = " ";
@@ -296,7 +297,8 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
       else {
         bool Lift2Flag = objectives[9];
         if(handleMoveCommand(tFloor-1, tRoom-1, playerFloor,playerRoom, energy, time,
-                          horizontalConn,inventory,inventoryCount,emergencyTripsLeft,Lift2Flag)) clearScreen();
+                          horizontalConn,inventory,inventoryCount,emergencyTripsLeft,Lift2Flag))
+                          clearScreen();
       }
     }
     else if (command=="inspect"){

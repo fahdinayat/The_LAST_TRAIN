@@ -9,9 +9,8 @@ bool canUseLift2(int fromFloor, int toFloor, bool lift2Operational, int emergenc
 
    if (fromFloor == toFloor) return false;
 
-    if(lift2Operational==1 || emergencyTripsLeft>0) sreturn true;
-    else return false;
-    
+    if(lift2Operational==1 || emergencyTripsLeft>0) return true;
+    else {return false;}   
 }
 bool canUseLift1(int fromFloor, int toFloor){
   if ((fromFloor == 0 && toFloor == 1) || (fromFloor == 1 && toFloor == 0)){return true;}

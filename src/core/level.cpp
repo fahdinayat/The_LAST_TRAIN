@@ -1,4 +1,9 @@
+#include<iostream>
 #include<level.h>
+#include<fstream>
+#include"level.h"
+#include"util.h"
+using namespace std;
 const char* getEntityName(char entitySymbol){
     switch(entitySymbol){
         case '<': return "Master Key";

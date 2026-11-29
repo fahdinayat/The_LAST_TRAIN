@@ -15,7 +15,11 @@ cout << "=== " << title << " ===" << endl;
 }
 void clearScreen()
 {
-system("cls");
+#ifdef _WIN32
+  system("cls");
+#else 
+  system("clear");
+#endif
 }
 void trimWhitespace(char* str)
 {
@@ -28,8 +32,8 @@ void trimWhitespace(char* str)
 
     int end=i-1;
   
-    while(end >=start && str[end]==' ')
-        end--;
+    while(end >=start && str[end]==' '){
+        end--;}
     
         int j=0;
     while(start<=end){

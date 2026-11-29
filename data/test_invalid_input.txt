@@ -1,0 +1,18 @@
+0 0
+9 9
+abc
+3 1
+dance
+move 9 9
+move abc
+move 3 2
+move 1 1
+collect <
+collect 4
+use *
+unlock 427
+inspect
+move 2 1
+move 3 1
+goals
+quit

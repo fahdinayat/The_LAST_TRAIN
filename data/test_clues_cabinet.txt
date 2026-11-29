@@ -1,0 +1,7 @@
+5 1
+unlock 000
+inspect
+unlock 111
+collect ^
+unlock 427
+quit

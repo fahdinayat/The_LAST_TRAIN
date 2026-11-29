@@ -42,6 +42,22 @@ int main() {
     std::cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
     std::cout << "===========================================\n";
 
+    int startFloor = 0;
+    int startRoom = 0;
+    while (!validateStartingRoom(startFloor, startRoom, horizontalConn)) {
+        std::cout << "Choose start floor (1-5) and room (1-4): ";
+        std::cin >> startFloor >> startRoom;
+        if (std::cin.fail()) {
+            if (std::cin.eof()) { return 1; }
+            std::cin.clear();
+            std::cin.ignore(1000, '\n');
+            startFloor = 0;
+            startRoom = 0;
+        }
+    }
+    playerFloor = startFloor - 1;
+    playerRoom = startRoom - 1;
+
     runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
                   horizontalConn, roomEntities, entityCounts);

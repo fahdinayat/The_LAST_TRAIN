@@ -5,7 +5,23 @@
 #include "level.h"
 
 // Terminal UI and dashboard rendering using primitive parameters
-
+void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int score,
+const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,int emergencyTripsLeft){
+int floortoshow = playerFloor + 1;
+int roomtoshow = playerRoom + 1;
+cout << "Floor" << floortoshow << " " << "Room" << roomtoshow <<endl;
+cout << "Energy: " << energy << endl;
+cout << "Time: " << time << endl;
+cout << "Score: " << score << endl;
+cout << "Emergency trips left: " << emergencyTripsLeft << endl;
+if (inventoryCount == 0){cout << "Inventory : Empty" << endl;}
+else {
+    for (int i = 0; i < inventoryCount; i++){
+      cout << inventory[i] << " " ;
+    }
+    cout << endl;
+  }                 
+}
 void renderRoomDetails(int floor, int room,const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                        int entityCount){
                         cout<<"---Floor"<<floor<<"-Room"<<room<<"---"<<endl;

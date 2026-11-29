@@ -104,7 +104,7 @@ if(itemSymbol==ENT_FUSE){
     
 }
 if(itemSymbol==ENT_CABINET_TRAIN_KEY){
-    if(currentFloor!=4 || currentRoom!=2){
+    if(currentFloor!=4 || currentRoom!=1){
         cout<<"The Train key can only be used in F5-R2"<<endl;
         return false;
     }
